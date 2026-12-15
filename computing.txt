@@ -1,0 +1,175 @@
+Computer Basics
+What is a computer?
+A. An electronic device that processes data
+B. A device used only for gaming
+C. A machine used only for printing
+D. A device used only for communication
+A
+Computer Basics
+What are the four basic functions of a computer?
+A. Create, delete, print, and scan
+B. Input, processing, output, and storage
+C. Typing, drawing, gaming, and browsing
+D. Opening, closing, copying, and pasting
+B
+Hardware
+Which component is known as the brain of the computer?
+A. Monitor
+B. Keyboard
+C. CPU
+D. Mouse
+C
+Hardware
+What does CPU stand for?
+A. Computer Processing Utility
+B. Central Program Unit
+C. Computer Power Unit
+D. Central Processing Unit
+D
+Hardware
+Which of the following is an input device?
+A. Keyboard
+B. Monitor
+C. Speaker
+D. Printer
+A
+Hardware
+Which device displays information from a computer?
+A. Mouse
+B. Monitor
+C. Scanner
+D. Keyboard
+B
+Computer Basics
+What is hardware?
+A. Computer programs
+B. Internet connections
+C. Physical parts of a computer
+D. Digital information
+C
+Software
+What is software?
+A. Computer cables
+B. Computer monitor
+C. Computer keyboard
+D. Programs and instructions
+D
+Software
+Which of the following is an operating system?
+A. Microsoft Windows
+B. Microsoft Word
+C. Google Chrome
+D. Adobe Photoshop
+A
+Memory
+What does RAM stand for?
+A. Read Access Memory
+B. Random Access Memory
+C. Run Active Memory
+D. Read Active Machine
+B
+Memory
+Which type of memory is volatile?
+A. ROM
+B. Hard Drive
+C. RAM
+D. SSD
+C
+Memory
+What does ROM stand for?
+A. Random Output Memory
+B. Read Operating Machine
+C. Run Only Memory
+D. Read-Only Memory
+D
+Hardware
+Which device produces a hard copy of a document?
+A. Printer
+B. Monitor
+C. Microphone
+D. Webcam
+A
+Hardware
+What is the main function of a motherboard?
+A. To display images
+B. To connect computer components
+C. To print documents
+D. To store files permanently
+B
+Hardware
+Which of the following is a storage device?
+A. Monitor
+B. Keyboard
+C. Hard Disk Drive
+D. Speaker
+C
+Internet
+What is the Internet?
+A. A single computer program
+B. A type of keyboard
+C. A computer operating system
+D. A global network of interconnected networks
+D
+Internet
+What does URL stand for?
+A. Uniform Resource Locator
+B. Universal Reading Link
+C. United Resource Language
+D. Uniform Reference Line
+A
+Internet
+Which of the following is a web browser?
+A. Microsoft Excel
+B. Google Chrome
+C. Windows 11
+D. Microsoft PowerPoint
+B
+Binary and Data
+What is the smallest basic unit of digital information?
+A. Byte
+B. Kilobyte
+C. Bit
+D. Megabyte
+C
+Binary and Data
+How many bits are in one byte?
+A. 2 bits
+B. 4 bits
+C. 16 bits
+D. 8 bits
+D
+Computer Basics
+Who is known as the Father of the Computer?
+A. Charles Babbage
+B. Bill Gates
+C. Steve Jobs
+D. Alan Turing
+A
+Software
+What is the main purpose of an operating system?
+A. To create websites
+B. To manage computer hardware and software
+C. To print documents
+D. To browse the Internet only
+B
+Binary and Data
+Which number system does a computer primarily use?
+A. Decimal
+B. Octal
+C. Binary
+D. Roman
+C
+Binary and Data
+What are the two digits used in the binary number system?
+A. 1 and 2
+B. 2 and 3
+C. 0 and 2
+D. 0 and 1
+D
+Software
+What is the main purpose of antivirus software?
+A. To detect and protect against malicious software
+B. To increase screen brightness
+C. To create presentations
+D. To improve typing speed
+A

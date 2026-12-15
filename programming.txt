@@ -1,0 +1,175 @@
+Flowcharts and Algorithms
+Which flowchart symbol represents a decision?
+A. Oval
+B. Rectangle
+C. Parallelogram
+D. Diamond
+D
+Flowcharts and Algorithms
+Which flowchart symbol is used for input and output?
+A. Oval
+B. Rectangle
+C. Parallelogram
+D. Diamond
+C
+Flowcharts and Algorithms
+What is an algorithm?
+A. A well-defined, step-by-step procedure for solving a specific problem
+B. A symbol used in flowcharts
+C. A type of variable in C
+D. A programming language
+A
+Basic Concepts and Syntax
+Which data type stores whole numbers without decimals?
+A. float
+B. int
+C. char
+D. double
+B
+Basic Concepts and Syntax
+Which format specifier is used to print a char?
+A. %d
+B. %f
+C. %c
+D. %lf
+C
+Basic Concepts and Syntax
+Which function should be used to read a line of text that contains spaces?
+A. scanf()
+B. printf()
+C. strlen()
+D. fgets()
+D
+Basic Concepts and Syntax
+What is the return value of a comparison in C?
+A. Either 1 (true) or 0 (false)
+B. Any whole number
+C. A single character
+D. A string of text
+A
+Selection
+Which statement provides an alternative set of instructions when the if condition is false?
+A. switch
+B. else
+C. break
+D. default
+B
+Selection
+In a switch statement, which keyword specifies the code to run if there is no case match?
+A. else
+B. break
+C. default
+D. exit
+C
+Selection
+What does the break statement do in a switch block?
+A. It repeats the switch block
+B. It ends the whole program
+C. It jumps to the default case
+D. It breaks out of the switch block and stops the execution
+D
+Repetition
+Which loop executes its body at least once, regardless of the test condition?
+A. do-while
+B. for
+C. while
+D. if
+A
+Repetition
+Which loop control statement skips the remaining body and jumps to the next iteration of the loop?
+A. break
+B. continue
+C. goto
+D. return
+B
+Repetition
+When does an infinite loop occur?
+A. When the loop body has only one statement
+B. When the loop uses braces { }
+C. When the test expression never becomes false
+D. When the loop runs exactly 10 times
+C
+Functions
+What return type is used when a function does not return a value?
+A. int
+B. char
+C. float
+D. void
+D
+Functions
+What does a function prototype declare?
+A. The function's name, return type, and parameters before it is defined
+B. The value returned by main()
+C. The loop used inside the function
+D. The file where the function is saved
+A
+Functions
+In pass by value, what does the function receive?
+A. The original variable itself
+B. A copy of the argument's value
+C. The memory address of the argument
+D. Nothing
+B
+Arrays
+How are the values of an array stored in memory?
+A. In separate files
+B. In the CPU only
+C. In contiguous memory
+D. In random locations
+C
+Arrays
+What is the index of the first element of an array?
+A. 1
+B. -1
+C. 2
+D. 0
+D
+Strings
+What character marks the end of a string in C?
+A. '\0' (the null character)
+B. '\n' (the new line)
+C. ';' (the semicolon)
+D. ' ' (the space)
+A
+Strings
+Which function gives the length of a string, excluding the null terminator?
+A. strcpy()
+B. strlen()
+C. strcmp()
+D. strcat()
+B
+Strings
+What does strcmp() return when the two strings are identical?
+A. 1
+B. -1
+C. 0
+D. The length of the string
+C
+File Handling
+Why do we use files in C?
+A. To make the program run faster
+B. To clear the computer's memory (RAM)
+C. To draw graphics on the screen
+D. To make data permanent, so it is kept after the program ends
+D
+File Handling
+Which file mode opens a file for reading, and the file must exist?
+A. "r"
+B. "w"
+C. "a"
+D. "w+"
+A
+File Handling
+Which file mode adds new data at the end of a file without overwriting it?
+A. "r"
+B. "a"
+C. "w"
+D. "r+"
+B
+File Handling
+What happens to an existing file when it is opened in "w" mode?
+A. New data is added at the end
+B. It is opened for reading only
+C. It is erased (overwritten)
+D. Nothing; it stays the same
+C
